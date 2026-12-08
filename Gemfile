@@ -7,7 +7,6 @@ ruby '4.0.10'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem 'rails', '~> 8.1.3'
-
 # Use Puma as the app server
 gem 'puma', '~> 8.0'
 
@@ -28,11 +27,11 @@ gem 'jbuilder', '~> 2.15'
 # Use Active Model has_secure_password
 # gem 'bcrypt', '~> 3.1.7'
 # for cognito
-gem 'aws-sdk-cognitoidentityprovider', '~> 1.144.0'
+gem 'aws-sdk-cognitoidentityprovider', '~> 1.141.0'
 # importing creds
 gem 'aws-sdk-s3', '~> 1'
 # Reduces boot times through caching; required in config/boot.rb
-gem 'bootsnap', '~> 1.24.6', require: false
+gem 'bootsnap', '~> 1.24.4', require: false
 
 # For background jobs
 gem 'solid_queue', '~> 1.4.0'
@@ -49,7 +48,7 @@ gem 'csv', '~> 3.3.5'
 # remove if not option two taken in project
 
 # For environment variables
-gem 'aws-sdk-ssm', '~> 1.216.0'
+gem 'aws-sdk-ssm', '~> 1.213.0'
 
 # Add rate limiting on the API
 gem 'rack-attack', '~> 6.8.0'
@@ -63,12 +62,12 @@ group :development, :test do
   gem 'dotenv-rails', '~> 3.2.0'
   gem 'i18n-tasks', '~> 1.1.2'
   gem 'rspec-rails', '~> 8.0.4'
-  gem 'rubocop', '~> 1.87.0'
+  gem 'rubocop', '~> 1.86.2'
   gem 'rubocop-performance', '~> 1.26.1'
-  gem 'rubocop-rails', '~> 2.35.4'
-  gem 'rubocop-rspec', '~> 3.10.2'
+  gem 'rubocop-rails', '~> 2.35.1'
+  gem 'rubocop-rspec', '~> 3.9.0'
   gem 'rubocop-rspec_rails', '~> 2.32.0'
-  gem 'brakeman', '~> 8.0.5'
+  gem 'brakeman', '~> 8.0.4'
 end
 
 group :development do
@@ -76,7 +75,7 @@ group :development do
   gem 'listen', '~> 3.10'
   gem 'web-console', '~> 4.3.0'
   # Spring speeds up development by keeping your application running in the background. Read more: https://github.com/rails/spring
-  gem 'spring', '~> 4.6.0'
+  gem 'spring', '~> 4.5.0'
   gem 'spring-watcher-listen', '~> 2.1.0'
 end
 
